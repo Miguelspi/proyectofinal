@@ -1,0 +1,285 @@
+.hero {
+  background-color: #1a1a1a;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.heroContent {
+  padding: 4rem 0;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.badge {
+  background-color: #ffc107;
+  color: #000;
+  font-size: 0.9rem;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: #ffc107;
+}
+
+.description {
+  font-size: 1.2rem;
+  color: #adb5bd;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.primaryButton {
+  background-color: #ffc107;
+  color: #000;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.primaryButton:hover {
+  background-color: #e0a800;
+  transform: translateY(-3px);
+  text-decoration: none;
+  color: #000;
+}
+
+.secondaryButton {
+  background-color: transparent;
+  color: white;
+  padding: 1rem 2.5rem;
+  border: 2px solid white;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.secondaryButton:hover {
+  background-color: white;
+  color: #000;
+  text-decoration: none;
+}
+
+.features {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  color: #adb5bd;
+  font-size: 1rem;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.featureIcon {
+  color: #ffc107;
+  font-size: 1.1rem;
+}
+
+/* Contenedor de imagen ajustado */
+.imageContainer {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  max-height: 500px; /* Altura máxima controlada */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageContainer:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+}
+
+/* Imagen que se ajusta al contenedor */
+.heroImage {
+  width: 100%;
+  height: auto; /* Altura automática para mantener proporción */
+  max-height: 500px; /* Misma altura máxima que el contenedor */
+  object-fit: contain; /* Muestra la imagen completa sin recortar */
+  object-position: center;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.heroImage:hover {
+  transform: scale(1.03);
+}
+
+/* Placeholder como fallback */
+.imagePlaceholder {
+  background-color: rgba(108, 117, 125, 0.25);
+  border-radius: 16px;
+  padding: 3rem;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.placeholderIcon {
+  color: #ffc107;
+  opacity: 0.5;
+  font-size: 8rem;
+}
+
+.placeholderText {
+  color: #6c757d;
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* Ajustes para tablets */
+@media (max-width: 1024px) {
+  .container {
+    max-width: 100%;
+    padding: 0 2rem;
+  }
+  
+  .title {
+    font-size: 3rem;
+  }
+  
+  .subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .imageContainer {
+    max-height: 450px;
+  }
+  
+  .heroImage {
+    max-height: 450px;
+  }
+}
+
+/* Ajustes para móviles */
+@media (max-width: 768px) {
+  .heroContent {
+    min-height: auto;
+    padding: 3rem 0;
+  }
+  
+  .container {
+    padding: 0 1rem;
+  }
+  
+  .title {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+  }
+  
+  .subtitle {
+    font-size: 1.4rem;
+  }
+  
+  .description {
+    font-size: 1.1rem;
+  }
+  
+  .buttonGroup {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .primaryButton,
+  .secondaryButton {
+    padding: 0.875rem 2rem;
+    font-size: 1rem;
+    text-align: center;
+  }
+  
+  .features {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .imageContainer {
+    max-height: 350px;
+    margin-top: 2rem;
+  }
+  
+  .heroImage {
+    max-height: 350px;
+  }
+  
+  .imagePlaceholder {
+    min-height: 350px;
+    padding: 2rem;
+  }
+  
+  .placeholderIcon {
+    font-size: 5rem;
+  }
+}
+
+/* Para pantallas muy grandes */
+@media (min-width: 1600px) {
+  .container {
+    max-width: 1400px;
+  }
+  
+  .heroContent {
+    min-height: 85vh;
+  }
+  
+  .imageContainer {
+    max-height: 550px;
+  }
+  
+  .heroImage {
+    max-height: 550px;
+  }
+}
